@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T02:03:53.625Z",
+  "scrapedAt": "2026-12-12T01:57:09.948Z",
   "total": 152,
   "products": [
     {
@@ -322,7 +322,7 @@
       "nameJp": "バハムートブリッツBK1-50I",
       "category": "スターター",
       "release": "2026.3.28",
-      "price": "¥2,200",
+      "price": "¥2,200（税���）",
       "img": "_image/CX13_list.png",
       "inCollection": true
     },
@@ -1663,7 +1663,7 @@
       "series": "BX",
       "type": "starter",
       "attr": "sta",
-      "nameJp": "ウィザードアロ���4-80B",
+      "nameJp": "ウィザードアロー4-80B",
       "category": "スターター",
       "release": "2023.7.15",
       "price": "¥1,980",
