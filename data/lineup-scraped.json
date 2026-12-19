@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T15:26:45.970Z",
+  "scrapedAt": "2026-12-19T14:45:43.220Z",
   "total": 154,
   "products": [
     {
@@ -1107,6 +1107,18 @@
       "inCollection": false
     },
     {
+      "code": "BX-00-ST02",
+      "series": "BX",
+      "type": "tool",
+      "attr": null,
+      "nameJp": null,
+      "category": "ツール",
+      "release": "2024.7.30",
+      "price": "¥500",
+      "img": "_image/BXG_st02_list.png",
+      "inCollection": false
+    },
+    {
       "code": "BX-00-ST01",
       "series": "BX",
       "type": "tool",
@@ -1837,18 +1849,6 @@
       "price": "¥1,980",
       "img": "_image/BX15_list.png",
       "inCollection": true
-    },
-    {
-      "code": "BX-00-ST02",
-      "series": "BX",
-      "type": "tool",
-      "attr": null,
-      "nameJp": null,
-      "category": "ツール",
-      "release": null,
-      "price": "¥500",
-      "img": "_image/BXG_st02_list.png",
-      "inCollection": false
     }
   ]
 }
