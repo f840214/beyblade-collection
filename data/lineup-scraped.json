@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-21T18:17:14.967Z",
+  "scrapedAt": "2026-12-22T16:15:12.375Z",
   "total": 154,
   "products": [
     {
@@ -1678,7 +1678,7 @@
       "nameJp": "ナイトシールド3-80N",
       "category": "スターター",
       "release": "2023.7.15",
-      "price": "¥1,980",
+      "price": "¥1,980（税込��",
       "img": "_image/BX04_list.png",
       "inCollection": true
     },
@@ -1687,7 +1687,7 @@
       "series": "BX",
       "type": "starter",
       "attr": "sta",
-      "nameJp": "ウィザードアロ���4-80B",
+      "nameJp": "ウィザードアロー4-80B",
       "category": "スターター",
       "release": "2023.7.15",
       "price": "¥1,980",
