@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-24T15:58:28.307Z",
+  "scrapedAt": "2026-12-25T16:01:48.176Z",
   "total": 154,
   "products": [
     {
@@ -31,7 +31,7 @@
       "series": "UX",
       "type": "set",
       "attr": null,
-      "nameJp": "ヘルズネザーデッキセット",
+      "nameJp": "ヘル��ネザーデッキセット",
       "category": "セット",
       "release": "2026.8.8",
       "price": "¥4,500",
@@ -1678,7 +1678,7 @@
       "nameJp": "ナイトシールド3-80N",
       "category": "スターター",
       "release": "2023.7.15",
-      "price": "¥1,980（税込��",
+      "price": "¥1,980",
       "img": "_image/BX04_list.png",
       "inCollection": true
     },
